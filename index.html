@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Hieu Tools</title>
+
+<style>
+body{
+    background:#000;
+    color:#00ffcc;
+    font-family:Arial;
+    text-align:center;
+}
+h1{
+    color:#00ffcc;
+}
+button{
+    margin:5px;
+    padding:10px;
+    background:#00ffcc;
+    border:none;
+    cursor:pointer;
+}
+.box{
+    display:none;
+    margin-top:20px;
+}
+.active{
+    display:block;
+}
+a{
+    color:#00ffcc;
+}
+p{
+    color:white;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>💀 HIEU TOOLS 💀</h1>
+
+<button onclick="show('1')">GameBoost</button>
+<button onclick="show('2')">NekoMod</button>
+<button onclick="show('3')">DuckMod</button>
+<button onclick="show('4')">FakeLag PC</button>
+<button onclick="show('5')">Lixie ESP</button>
+<button onclick="show('6')">Liên hệ</button>
+
+<div id="1" class="box active">
+<h2>GameBoost</h2>
+<p>Fake lag Android giúp tạo độ trễ mạng khi chơi game.</p>
+<a href="GameBoosterV3.apk" download>Tải xuống</a>
+</div>
+
+<div id="2" class="box">
+<h2>NekoMod</h2>
+<p>Hack Android hỗ trợ chỉnh sửa và can thiệp game/app.</p>
+<a href="neko-mod-x-phv-v15.apk" download>Tải xuống</a>
+</div>
+
+<div id="3" class="box">
+<h2>DuckMod</h2>
+<p>Hack Android giúp tăng khả năng tùy chỉnh và mod game.</p>
+<a href="duck-mods-vip-v16.apk" download>Tải xuống</a>
+</div>
+
+<div id="4" class="box">
+<h2>FakeLag PC</h2>
+<p>Fake lag PC bằng Python để test ping và độ trễ mạng.</p>
+<a href="fakelag.py" download>Tải xuống</a>
+</div>
+
+<div id="5" class="box">
+<h2>Lixie ESP</h2>
+<p>Tool định vị PC và làm việc với ESP.</p>
+<a href="LIXIESP.zip" download>Tải xuống</a>
+</div>
+
+<div id="6" class="box">
+<h2>Liên hệ</h2>
+<a href="https://www.facebook.com/share/1CAjogrcDw/" target="_blank">Facebook</a>
+<p>Zalo: 0924999469</p>
+</div>
+
+<script>
+function show(id){
+    let box=document.querySelectorAll('.box');
+    box.forEach(x=>x.style.display="none");
+    document.getElementById(id).style.display="block";
+}
+</script>
+
+</body>
+</html>
